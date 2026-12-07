@@ -1,0 +1,7 @@
+{
+  "package": "cozy-lucky-scoop-script",
+  "target": "Cozy Lucky Scoop Order",
+  "version": "v2.3.5",
+  "arch": "x86_64",
+  "salt": "e4956b"
+}
